@@ -418,7 +418,7 @@ void Player::UpdateState()
     {
         HP -= MaxHP * 4 / 100;
 
-        StateInfo.DecreaseTurn(EState::Slow);
+        StateInfo.DecreaseTurn(EState::Bleeding);
 
         if (StateInfo.GetTurn(EState::Bleeding) <= 0)
         {
